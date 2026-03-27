@@ -4,7 +4,7 @@ DSMOTE: Density-Aware SMOTE
 Implementation of the algorithm proposed in:
 "A Hybrid Oversampling Framework for Addressing Class Imbalance in NIDS Using DSMOTE"
 
-Author: Your Name
+Author: Eyad Magdy Kamal
 """
 
 from typing import Tuple, Dict, Optional
