@@ -9,6 +9,7 @@ Official implementation of the paper:
 Check Visulaization: https://huggingface.co/spaces/eyad222/DSMOTE
 
 
+![VIS](DEMO.gif)
 
 
 ## Overview
