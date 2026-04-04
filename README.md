@@ -42,6 +42,6 @@ pip install -r requirements.txt
 
 @article{dsmote2026,
   title={A Hybrid Oversampling Framework for Addressing Class Imbalance in Network Intrusion Detection Systems Using Dynamic SMOTE},
-  author={Eyad Magdy Kamal},
+  author={Dr Wael.F.ElSersy, Eyad Magdy Kamal},
   year={2026}
 }
