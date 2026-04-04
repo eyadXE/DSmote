@@ -6,6 +6,11 @@ Official implementation of the paper:
 
 ---
 
+Check Visulaization: https://huggingface.co/spaces/eyad222/DSMOTE
+
+
+
+
 ## Overview
 
 Class imbalance is a major challenge in Machine Learning, especially in Network Intrusion Detection Systems (NIDS), where minority attack classes are often underrepresented.
